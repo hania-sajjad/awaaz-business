@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-22T17:11:08.712Z",
+ "table": [
+  {
+   "language": "ur",
+   "commands": 5,
+   "not run": 0,
+   "understanding %": 100,
+   "word error %": 11
+  },
+  {
+   "language": "pa",
+   "commands": 5,
+   "not run": 0,
+   "understanding %": 60,
+   "word error %": 46
+  },
+  {
+   "language": "skr",
+   "commands": 5,
+   "not run": 0,
+   "understanding %": 40,
+   "word error %": 39
+  },
+  {
+   "language": "sd",
+   "commands": 5,
+   "not run": 0,
+   "understanding %": 60,
+   "word error %": 97
+  },
+  {
+   "language": "ps",
+   "commands": 5,
+   "not run": 0,
+   "understanding %": 20,
+   "word error %": 92
+  }
+ ],
+ "details": [
+  {
+   "lang": "ur",
+   "id": "01",
+   "ok": true,
+   "transcript": " سنا کا بل پندرہ سو روپے ہے",
+   "english": "Sana's bill is fifteen hundred rupees.",
+   "actions": [
+    {
+     "type": "create_invoice",
+     "customer": "Sana",
+     "amount": 1500
+    }
+   ]
+  },
+  {
+   "lang": "ur",
+   "id": "02",
+   "ok": true,
+   "transcript": " احمد کی پچھلی ادائیگی ابھی باقی ہے",
+   "english": "Ahmed's previous payment is still pending",
+   "actions": [
+    {
+     "type": "send_reminder",
+     "customer": "Ahmed"
+    }
+   ]
+  },
+  {
+   "lang": "ur",
+   "id": "03",
+   "ok": true,
+   "transcript": " اسد کی خریداری کی رسید بنا دیں",
+   "english": "Create a receipt for Asad's purchase.",
+   "actions": [
+    {
+     "type": "create_invoice",
+     "customer": "Asad"
+    }
+   ]
+  },
+  {
+   "lang": "ur",
+   "id": "04",
+   "ok": true,
+   "transcript": " اس چیز پر دس فیصد ڈسکاؤنٹ ہے",
+   "english": "There is a ten percent discount on this item.",
+   "actions": []
+  },
+  {
+   "lang": "ur",
+   "id": "05",
+   "ok": true,
+   "transcript": " اصد نے ابھی پانچ سو روپے ادا کیے ہے",
+   "english": "Asad has just paid five hundred rupees.",
+   "actions": [
+    {
+     "type": "record_payment",
+     "customer": "Asad",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "lang": "pa",
+   "id": "01",
+   "ok": false,
+   "transcript": " سنادھا کل بل پندران سورپیہ",
+   "english": "Sanadha kal bill pandran sorpiyah",
+   "actions": []
+  },
+  {
+   "lang": "pa",
+   "id": "02",
+   "ok": true,
+   "transcript": " احمد دی پچھلی ادائیگی ہنوی باقی ہے",
+   "english": "Ahmed's previous payment is still pending.",
+   "actions": [
+    {
+     "type": "send_reminder",
+     "customer": "Ahmed"
+    }
+   ]
+  },
+  {
+   "lang": "pa",
+   "id": "03",
+   "ok": true,
+   "transcript": " اسدی خریداری دی رسید بنا دیو",
+   "english": "Asadi, make a receipt for the purchase.",
+   "actions": [
+    {
+     "type": "create_invoice",
+     "customer": "Asadi"
+    }
+   ]
+  },
+  {
+   "lang": "pa",
+   "id": "04",
+   "ok": true,
+   "transcript": " ایس چیز تے دس فیصد ڈسکاؤنٹ ہے",
+   "english": "There is a ten percent discount on this item.",
+   "actions": []
+  },
+  {
+   "lang": "pa",
+   "id": "05",
+   "ok": false,
+   "transcript": " اسد نے ہون پانچ سور پے دے دیتے نے",
+   "english": "Asad has now paid five sur.",
+   "actions": []
+  },
+  {
+   "lang": "skr",
+   "id": "01",
+   "ok": false,
+   "transcript": " سنادہ کل بل پندرہ سو روپے ہے",
+   "english": "The total bill is fifteen hundred rupees.",
+   "actions": [
+    {
+     "type": "create_invoice",
+     "amount": 1500
+    }
+   ]
+  },
+  {
+   "lang": "skr",
+   "id": "02",
+   "ok": true,
+   "transcript": " احمد دی پچھلی ادائیگی ہانوی باقی ہے",
+   "english": "Ahmed's previous payment is still pending",
+   "actions": [
+    {
+     "type": "send_reminder",
+     "customer": "Ahmed"
+    }
+   ]
+  },
+  {
+   "lang": "skr",
+   "id": "03",
+   "ok": false,
+   "transcript": " اصلاً دی خریداری دی رسید بنانے ہو",
+   "english": "Actually, make a receipt for the purchase.",
+   "actions": [
+    {
+     "type": "create_invoice"
+    }
+   ]
+  },
+  {
+   "lang": "skr",
+   "id": "04",
+   "ok": true,
+   "transcript": " ان چیز تے دس فیصد ڈسکاؤنٹ ہے",
+   "english": "There is a ten percent discount on this item.",
+   "actions": []
+  },
+  {
+   "lang": "skr",
+   "id": "05",
+   "ok": false,
+   "transcript": " اصدہان پنچ سو روپے دے دیتے ہیں",
+   "english": "I will give you five hundred rupees.",
+   "actions": []
+  },
+  {
+   "lang": "sd",
+   "id": "01",
+   "ok": true,
+   "transcript": " سنا جو کل بل پندرہ سو روپیہ ہے",
+   "english": "Sana, the total bill is fifteen hundred rupees.",
+   "actions": [
+    {
+     "type": "create_invoice",
+     "customer": "Sana",
+     "amount": 1500
+    }
+   ]
+  },
+  {
+   "lang": "sd",
+   "id": "02",
+   "ok": true,
+   "transcript": " احمد جی پوئے دائے گی انہاں باقی آہے",
+   "english": "Ahmed, you still have an outstanding balance.",
+   "actions": [
+    {
+     "type": "send_reminder",
+     "customer": "Ahmed"
+    }
+   ]
+  },
+  {
+   "lang": "sd",
+   "id": "03",
+   "ok": false,
+   "transcript": " آسان جی خریدار یہ جی رسیٹ ٹھائے لیو",
+   "english": "Here, buyer, take the receipt.",
+   "actions": []
+  },
+  {
+   "lang": "sd",
+   "id": "04",
+   "ok": true,
+   "transcript": " ہنشائی تھی دہ سیکڑو رائت آئے",
+   "english": "He/she came with a hundred rupees",
+   "actions": []
+  },
+  {
+   "lang": "sd",
+   "id": "05",
+   "ok": false,
+   "transcript": " اصلاً نانے پنسو روپے آدھا کہا ہیں",
+   "english": "Actually, it's fifteen rupees, half is said.",
+   "actions": []
+  },
+  {
+   "lang": "ps",
+   "id": "01",
+   "ok": false,
+   "transcript": " دسنا تول بل پندرہ سو روپیه دی",
+   "english": "Tell me the total bill is fifteen hundred rupees.",
+   "actions": []
+  },
+  {
+   "lang": "ps",
+   "id": "02",
+   "ok": false,
+   "transcript": " احمد پخوان نیای پیسی لا هم پاتے دی",
+   "english": "Ahmad, the old man, also gave the money.",
+   "actions": []
+  },
+  {
+   "lang": "ps",
+   "id": "03",
+   "ok": false,
+   "transcript": " ده اصد ده پیروت ده رسی جوڑ کریں",
+   "english": "Add 10 ropes",
+   "actions": [
+    {
+     "type": "add_stock",
+     "item": "rope",
+     "quantity": 10
+    }
+   ]
+  },
+  {
+   "lang": "ps",
+   "id": "04",
+   "ok": true,
+   "transcript": " پیده توکی لسلونه تقفیف شده",
+   "english": "Pide is discounted",
+   "actions": []
+  },
+  {
+   "lang": "ps",
+   "id": "05",
+   "ok": false,
+   "transcript": " اصدوز پنج ساس روپے ورکڑ دیتیه",
+   "english": "Give five hundred rupees today.",
+   "actions": []
+  }
+ ]
+}

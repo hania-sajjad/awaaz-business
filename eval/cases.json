@@ -1,0 +1,102 @@
+[
+ {
+  "id": "01",
+  "say": "Sana's total bill is 1500 rupees.",
+  "expect": [
+   {
+    "type": "create_invoice",
+    "customer": "Sana",
+    "amount": 1500
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "say": "Ahmed's previous payment is still pending.",
+  "expect": [
+   {
+    "type": "send_reminder",
+    "customer": "Ahmed"
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "say": "Make a receipt for Asad's purchase.",
+  "expect": [
+   {
+    "type": "create_invoice",
+    "customer": "Asad"
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "say": "There is a ten percent discount on this item.",
+  "expect": []
+ },
+ {
+  "id": "05",
+  "say": "Asad has just paid 500 rupees.",
+  "expect": [
+   {
+    "type": "record_payment",
+    "customer": "Asad",
+    "amount": 500
+   }
+  ]
+ },
+ {
+  "id": "06",
+  "say": "Add 20 packets of sugar at 150 rupees each.",
+  "expect": [
+   {
+    "type": "add_stock",
+    "item": "sugar",
+    "quantity": 20,
+    "price": 150
+   }
+  ]
+ },
+ {
+  "id": "07",
+  "say": "Add a new customer Ali, number 0322 0000009.",
+  "expect": [
+   {
+    "type": "add_customer",
+    "name": "Ali",
+    "phone": "03220000009"
+   }
+  ]
+ },
+ {
+  "id": "08",
+  "say": "Who still owes me money?",
+  "expect": [
+   {
+    "type": "report"
+   }
+  ]
+ },
+ {
+  "id": "09",
+  "say": "Make Asad's bill for 900. No, make it 1100.",
+  "expect": [
+   {
+    "type": "create_invoice",
+    "customer": "Asad",
+    "amount": 1100
+   }
+  ]
+ },
+ {
+  "id": "10",
+  "say": "How much tea stock is left?",
+  "expect": [
+   {
+    "type": "check_stock",
+    "item": "tea"
+   }
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+node_modules/
+.env*
+!.env.example
+test-results/
+playwright-report/
+# voice recordings are personal data
+eval/audio/**/*.m4a
+eval/audio/**/*.mp3
+eval/audio/**/*.wav
+eval/audio/**/*.webm
+eval/audio/**/*.ogg
+eval/audio/**/*.opus
+*.zip

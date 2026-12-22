@@ -1,0 +1,30 @@
+{
+ "name": "awaaz-khata",
+ "type": "module",
+ "scripts": {
+  "start": "node --env-file=.env src/server.js",
+  "test": "node --test test/core.test.js",
+  "test:api": "node --env-file=.env --test --test-concurrency=1 test/api.test.js test/isolation.test.js",
+  "test:e2e": "node --env-file=.env node_modules/@playwright/test/cli.js test",
+  "explain": "node --env-file=.env scripts/explain.js",
+  "load": "node --env-file=.env scripts/load.js",
+  "evaluate": "node --env-file=.env eval/run.js",
+  "seed": "node --env-file=.env scripts/seed.js"
+ },
+ "dependencies": {
+  "ajv": "^8",
+  "express": "^5",
+  "ioredis": "^5",
+  "kafkajs": "^2",
+  "express-rate-limit": "^7",
+  "helmet": "^8",
+  "jsonwebtoken": "^9",
+  "mongoose": "^8",
+  "multer": "^2",
+  "socket.io": "^4"
+ },
+ "devDependencies": {
+  "@playwright/test": "^1",
+  "supertest": "^7"
+ }
+}

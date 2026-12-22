@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Awaaz Khata</title>
+<link rel="stylesheet" href="style.css">
+<header>🎤 آواز کھاتہ</header><main>
+<div id="login"><h3>اپنا فون نمبر لکھیں</h3><input id="phone" inputmode="numeric" placeholder="📱 03001234567">
+<select id="role"><option value="owner">🏪 دکاندار</option><option value="customer">👤 گاہک</option></select>
+<select id="lang"><option value="ur">اردو</option><option value="pa">پنجابی</option><option value="skr">سرائیکی</option><option value="ps">پښتو</option><option value="sd">سنڌي</option></select>
+<button id="send">📩 کوڈ منگوائیں</button><input id="code" inputmode="numeric" placeholder="🔢 کوڈ"><button id="go">✅ داخل ہوں</button></div>
+<div id="owner" hidden><h2 id="shop"></h2><button id="namebtn" hidden>🏪 🎤 دکان کا نام بولیں</button><button id="mic">🎤</button>
+<div id="testbox" hidden><input id="text" placeholder="Test mode: type English"><button id="run">▶️</button></div><div id="card"></div></div>
+<h2 id="who"></h2><div id="out"></div><div id="view"></div>
+<div id="bottom" hidden><div id="today"></div><button id="sum">🔄 آج کا حساب</button><div id="history"></div></div></main>
+<script src="/vendor/socket.io.js"></script><script src="i18n.js"></script><script src="ui.js"></script><script src="lang.js"></script><script src="app.js"></script>
